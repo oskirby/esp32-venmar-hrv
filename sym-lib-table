@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "esp32-venmar-hrv")(type "KiCad")(uri "${KIPRJMOD}/esp32-venmar-hrv.kicad_sym")(options "")(descr ""))
+)
